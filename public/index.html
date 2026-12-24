@@ -63,6 +63,21 @@ header .brand small,header nav a{color:white}
 #specjaly .photo{border-color:#bf9754}
 #specjaly .food h3{color:white;border-top:1px solid #bf9754}
 #specjaly .photo:focus-visible{outline:3px solid white;outline-offset:-4px}
+</style><style>
+#menu{scroll-margin-top:106px;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22320%22%20height%3D%22240%22%20viewBox%3D%220%200%20320%20240%22%3E%3Cg%20stroke%3D%22%23bceaff%22%20stroke-opacity%3D%22.09%22%20stroke-width%3D%22.6%22%20fill%3D%22%2391cdff%22%3E%3Cpath%20fill-opacity%3D%22.08%22%20d%3D%22M0%200L106%2034%2066%20155Z%20M106%2034L232%200%20193%20108Z%20M193%20108L320%2056%20280%20211Z%20M66%20155L193%20108%20127%20240Z%22%2F%3E%3Cpath%20fill-opacity%3D%22.035%22%20d%3D%22M0%200L66%20155%200%20192Z%20M66%20155L106%2034%20193%20108Z%20M232%200L320%2056%20193%20108Z%20M127%20240L193%20108%20280%20211Z%20M280%20211L320%2056%20320%20240Z%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E"),radial-gradient(ellipse at 92% 3%,#24436c,transparent 40%),linear-gradient(150deg,#060b15,#0c1a31 48%,#05080f);color:white;border-color:#967849}
+#menu .rule{background:linear-gradient(90deg,#d9a64e,#fff4ce)}
+#menu h2,#menu h3{color:#ffdc95}
+#menu p,#menu .menu-note{color:#edf5ff}
+#menu .menu-board,#menu .menu-list li{position:relative;border:1px solid transparent;background:linear-gradient(145deg,#172943,#080f1c 75%) padding-box,linear-gradient(125deg,#dfb76e,#fff9df 13%,#617897 40%,#344865 65%,#a7d6ff) border-box;box-shadow:0 6px 20px #0004}
+#menu #open-menu{background:linear-gradient(115deg,#deb064,#fff1bf,#e7bd72);color:#110f0b;border:1px solid #fff0c4}
+#menu #open-menu:hover{filter:brightness(1.1)}
+#menu .menu-board:after,#menu .menu-list li:nth-child(3n+1):after,#menu .rule:after{content:"";position:absolute;pointer-events:none;right:9%;top:-10px;width:19px;height:19px;background:white;clip-path:polygon(50% 0,58% 39%,100% 50%,58% 58%,50% 100%,42% 58%,0 50%,42% 39%);animation:diamondGlow 4.8s ease-in-out infinite}
+#menu .rule{position:relative}
+#menu .rule:after{right:-10px;top:-8px;animation-delay:-2s}
+#menu .menu-board:after{width:28px;height:28px;top:-14px;animation-delay:-1s}
+#menu .menu-list li:nth-child(6n+4):after{right:25%;animation-delay:-3.3s}
+@keyframes diamondGlow{0%,55%,100%{opacity:.22;transform:scale(.38)}75%{opacity:1;transform:scale(1.12)}}
+@media(prefers-reduced-motion:reduce){#menu .menu-board:after,#menu .menu-list li:nth-child(3n+1):after,#menu .rule:after{animation:none;transform:scale(.7)}}
 </style></head>
 <body>
 <a class="skip" href="#main">Przejdź do treści</a>
